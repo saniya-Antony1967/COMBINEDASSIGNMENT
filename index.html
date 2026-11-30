@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Half Adder Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="page">
+
+        <header class="title-box">
+            <h1>Half Adder Simulator</h1>
+            <p>Explore the Sum and Carry outputs</p>
+        </header>
+
+        <main class="container">
+
+            <!-- Simulator Box -->
+            <section class="box">
+                <h2>Simulator</h2>
+
+                <div class="inputs">
+                    <div class="input-group">
+                        <label for="a">Input A</label>
+                        <select id="a">
+                            <option value="0">0</option>
+                            <option value="1">1</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="b">Input B</label>
+                        <select id="b">
+                            <option value="0">0</option>
+                            <option value="1">1</option>
+                        </select>
+                    </div>
+                </div>
+
+                <button onclick="calculate()">Calculate</button>
+
+                <div class="outputs">
+                    <div class="output">
+                        <span>Sum</span>
+                        <strong id="sum">0</strong>
+                    </div>
+
+                    <div class="output">
+                        <span>Carry</span>
+                        <strong id="carry">0</strong>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Truth Table Box -->
+            <section class="box">
+                <h2>Truth Table</h2>
+
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>A</th>
+                                <th>B</th>
+                                <th>Sum</th>
+                                <th>Carry</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr id="row00">
+                                <td>0</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>0</td>
+                            </tr>
+                            <tr id="row01">
+                                <td>0</td>
+                                <td>1</td>
+                                <td>1</td>
+                                <td>0</td>
+                            </tr>
+                            <tr id="row10">
+                                <td>1</td>
+                                <td>0</td>
+                                <td>1</td>
+                                <td>0</td>
+                            </tr>
+                            <tr id="row11">
+                                <td>1</td>
+                                <td>1</td>
+                                <td>0</td>
+                                <td>1</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
